@@ -44,7 +44,7 @@ h1 text { font: 900 100px Nexa, system-ui, sans-serif; }
   width: min(61svh, 52vw, 46rem);
   aspect-ratio: 1;
   left: 50%;
-  top: 91%;
+  top: 101%;
   transform: translate(-50%, -50%) rotate(-7deg);
   padding: 0;
   border: 0;
