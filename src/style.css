@@ -41,11 +41,11 @@ h1 text { font: 900 100px Nexa, system-ui, sans-serif; }
 }
 .plush {
   position: absolute;
-  width: min(58svh, 49vw, 44rem);
+  width: min(61svh, 52vw, 46rem);
   aspect-ratio: 1;
   left: 50%;
-  top: 84%;
-  transform: translate(-50%, -50%) rotate(-4deg);
+  top: 91%;
+  transform: translate(-50%, -50%) rotate(-7deg);
   padding: 0;
   border: 0;
   background: transparent;
@@ -77,7 +77,7 @@ footer {
   text-transform: uppercase;
 }
 @media (max-width: 640px) and (orientation: portrait) {
-  .plush { width: min(87vw, 49svh); }
+  .plush { width: min(89vw, 52svh); }
   footer { font-size: .53rem; }
 }
 @media (prefers-reduced-motion: reduce) {
