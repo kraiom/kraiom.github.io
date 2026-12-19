@@ -1,0 +1,7 @@
+# Kraiom
+
+> Kraiom is an independent game studio. We make games because we love making games.
+
+- Website: https://kraiom.com/
+- This site is a single-page introduction to the studio.
+- The whale is Kraiom's mascot and an interactive visual, not a game or a product listing.
